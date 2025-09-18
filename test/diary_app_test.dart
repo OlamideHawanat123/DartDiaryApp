@@ -5,4 +5,16 @@ void main() {
   test('calculate', () {
     expect(calculate(), 42);
   });
+
+  test('add', (){
+    expect(add(), 8);
+  });
+
+  test('divide', (){
+    expect(divide(), 0.0);
+  });
+
+  test('hello', (){
+    expect(hello(), "hello world");
+  });
 }
